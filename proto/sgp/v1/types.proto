@@ -1,6 +1,6 @@
 syntax = "proto3";
 package sgp.v1;
-option go_package = "github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1;sgpv1";
+option go_package = "github.com/yardrail/sessiongraphprotocol/gen/sgp/v1;sgpv1";
 
 import "google/protobuf/timestamp.proto";
 

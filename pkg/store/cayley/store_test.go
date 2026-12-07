@@ -8,8 +8,8 @@ import (
 
 	"github.com/cayleygraph/cayley/graph"
 	_ "github.com/cayleygraph/cayley/graph/memstore"
-	cayleystore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/cayley"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 func newTestStore(t *testing.T) *cayleystore.Store {

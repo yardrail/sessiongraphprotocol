@@ -1,10 +1,10 @@
-module github.com/restrukt-ai/sessiongraphprotocol/examples/adk-oac-sgp-agent
+module github.com/yardrail/sessiongraphprotocol/examples/adk-oac-sgp-agent
 
 go 1.26.3
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/restrukt-ai/sessiongraphprotocol v0.0.0
+	github.com/yardrail/sessiongraphprotocol v0.0.0
 	google.golang.org/adk v1.4.0
 	google.golang.org/genai v1.57.0
 )
@@ -61,4 +61,4 @@ require (
 	rsc.io/ordered v1.1.1 // indirect
 )
 
-replace github.com/restrukt-ai/sessiongraphprotocol => ../..
+replace github.com/yardrail/sessiongraphprotocol => ../..

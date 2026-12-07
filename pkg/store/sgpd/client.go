@@ -12,10 +12,10 @@ import (
 	"connectrpc.com/connect"
 	"golang.org/x/net/http2"
 
-	sgpv1 "github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1"
-	"github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1/sgpv1connect"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/store/sgpd/convert"
+	sgpv1 "github.com/yardrail/sessiongraphprotocol/gen/sgp/v1"
+	"github.com/yardrail/sessiongraphprotocol/gen/sgp/v1/sgpv1connect"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/store/sgpd/convert"
 )
 
 // ErrUnsupported is returned by methods that require the management client which is not wired.

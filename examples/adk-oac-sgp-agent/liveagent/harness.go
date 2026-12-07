@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	sgp "github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	sgp "github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 type Harness struct {

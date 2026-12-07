@@ -3,7 +3,7 @@ package codingagent
 import (
 	"testing"
 
-	sgp "github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	sgp "github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 func TestSpawnSubagentCarriesProvenance(t *testing.T) {

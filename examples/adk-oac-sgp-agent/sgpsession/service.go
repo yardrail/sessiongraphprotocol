@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	sgp "github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
-	jsonstore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/json"
+	sgp "github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	jsonstore "github.com/yardrail/sessiongraphprotocol/pkg/store/json"
 	"google.golang.org/adk/session"
 )
 

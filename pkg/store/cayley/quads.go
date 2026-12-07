@@ -8,7 +8,7 @@ import (
 
 	"github.com/cayleygraph/cayley/graph"
 	"github.com/cayleygraph/quad"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 // Predicate constants — all use the "sgp:" namespace prefix.

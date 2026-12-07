@@ -15,7 +15,7 @@ import (
 	"github.com/cayleygraph/cayley/graph"
 	"github.com/cayleygraph/cayley/graph/path"
 	"github.com/cayleygraph/quad"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 // Edge is a directed graph edge returned by GetSessionGraph.
