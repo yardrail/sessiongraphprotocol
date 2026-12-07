@@ -18,10 +18,10 @@ import (
 	"google.golang.org/adk/cmd/launcher/full"
 	"google.golang.org/adk/model/gemini"
 
-	"github.com/restrukt-ai/sessiongraphprotocol/examples/adk-oac-sgp-agent/liveagent"
-	"github.com/restrukt-ai/sessiongraphprotocol/examples/adk-oac-sgp-agent/oacstream"
-	"github.com/restrukt-ai/sessiongraphprotocol/examples/adk-oac-sgp-agent/sgpsession"
-	jsonstore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/json"
+	"github.com/yardrail/sessiongraphprotocol/examples/adk-oac-sgp-agent/liveagent"
+	"github.com/yardrail/sessiongraphprotocol/examples/adk-oac-sgp-agent/oacstream"
+	"github.com/yardrail/sessiongraphprotocol/examples/adk-oac-sgp-agent/sgpsession"
+	jsonstore "github.com/yardrail/sessiongraphprotocol/pkg/store/json"
 )
 
 const (

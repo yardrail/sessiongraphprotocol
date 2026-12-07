@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	jsonstore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/json"
+	jsonstore "github.com/yardrail/sessiongraphprotocol/pkg/store/json"
 	"google.golang.org/genai"
 )
 

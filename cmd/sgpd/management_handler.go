@@ -5,11 +5,11 @@ import (
 	"errors"
 
 	"connectrpc.com/connect"
-	sgpv1 "github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1"
-	"github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1/sgpv1connect"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
-	cayleystore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/cayley"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/store/sgpd/convert"
+	sgpv1 "github.com/yardrail/sessiongraphprotocol/gen/sgp/v1"
+	"github.com/yardrail/sessiongraphprotocol/gen/sgp/v1/sgpv1connect"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
+	"github.com/yardrail/sessiongraphprotocol/pkg/store/sgpd/convert"
 )
 
 type managementHandler struct {

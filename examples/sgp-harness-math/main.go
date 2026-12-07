@@ -18,9 +18,9 @@ import (
 	_ "github.com/cayleygraph/cayley/graph/memstore"
 	hidalgo_flat "github.com/hidal-go/hidalgo/kv/flat"
 	hidalgo_leveldb "github.com/hidal-go/hidalgo/kv/flat/leveldb"
-	cayleystore "github.com/restrukt-ai/sessiongraphprotocol/pkg/store/cayley"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/store/sgpd"
+	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/store/sgpd"
 )
 
 type stringSlice []string

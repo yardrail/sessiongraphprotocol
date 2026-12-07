@@ -9,7 +9,7 @@ import (
 	"os/exec"
 	"time"
 
-	sgp "github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	sgp "github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 const maxToolSteps = 10

@@ -11,7 +11,7 @@ The protocol is designed for agent harnesses and orchestrators that need to:
 - persist session state outside process memory,
 - and reconstruct the exact canonical message history for inference.
 
-This repository provides a publishable Go package at `github.com/restrukt-ai/sessiongraphprotocol` that implements those primitives.
+This repository provides a publishable Go package at `github.com/yardrail/sessiongraphprotocol` that implements those primitives.
 
 ## Protocol Model
 
@@ -37,7 +37,7 @@ The Go package currently provides:
 ## Installation
 
 ```bash
-go get github.com/restrukt-ai/sessiongraphprotocol
+go get github.com/yardrail/sessiongraphprotocol
 ```
 
 ## Core Usage
@@ -50,7 +50,7 @@ package main
 import (
 	"fmt"
 
-	sgp "github.com/restrukt-ai/sessiongraphprotocol"
+	sgp "github.com/yardrail/sessiongraphprotocol"
 )
 
 func main() {
@@ -159,7 +159,7 @@ package main
 import (
 	"context"
 
-	sgp "github.com/restrukt-ai/sessiongraphprotocol"
+	sgp "github.com/yardrail/sessiongraphprotocol"
 )
 
 func main() {

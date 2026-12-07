@@ -1,4 +1,4 @@
-module github.com/restrukt-ai/sessiongraphprotocol
+module github.com/yardrail/sessiongraphprotocol
 
 go 1.26.3
 

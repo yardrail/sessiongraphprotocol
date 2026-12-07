@@ -8,7 +8,7 @@ import (
 	connect "connectrpc.com/connect"
 	context "context"
 	errors "errors"
-	v1 "github.com/restrukt-ai/sessiongraphprotocol/gen/sgp/v1"
+	v1 "github.com/yardrail/sessiongraphprotocol/gen/sgp/v1"
 	http "net/http"
 	strings "strings"
 )

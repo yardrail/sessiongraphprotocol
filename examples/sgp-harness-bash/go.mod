@@ -1,11 +1,11 @@
-module github.com/restrukt-ai/sessiongraphprotocol/examples/sgp-harness-bash
+module github.com/yardrail/sessiongraphprotocol/examples/sgp-harness-bash
 
 go 1.26.3
 
 require (
 	github.com/cayleygraph/cayley v0.7.7
 	github.com/hidal-go/hidalgo v0.0.0-20190814174001-42e03f3b5eaa
-	github.com/restrukt-ai/sessiongraphprotocol v0.0.0
+	github.com/yardrail/sessiongraphprotocol v0.0.0
 )
 
 require (
@@ -28,4 +28,4 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 )
 
-replace github.com/restrukt-ai/sessiongraphprotocol => ../..
+replace github.com/yardrail/sessiongraphprotocol => ../..

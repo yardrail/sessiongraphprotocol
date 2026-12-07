@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 const watchBufSize = 64

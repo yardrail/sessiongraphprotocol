@@ -15,7 +15,7 @@ import (
 
 	oacv1 "github.com/restrukt-ai/openagentcontainers/pkg/api/oac/v1"
 	"github.com/restrukt-ai/openagentcontainers/pkg/api/oac/v1/oacv1connect"
-	"github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 )
 
 // oacConfig holds OAC runtime configuration read from environment variables.

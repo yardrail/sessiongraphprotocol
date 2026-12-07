@@ -14,8 +14,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/restrukt-ai/sessiongraphprotocol/examples/adk-oac-sgp-agent/codingagent"
-	sgp "github.com/restrukt-ai/sessiongraphprotocol/pkg/sgp"
+	"github.com/yardrail/sessiongraphprotocol/examples/adk-oac-sgp-agent/codingagent"
+	sgp "github.com/yardrail/sessiongraphprotocol/pkg/sgp"
 	"google.golang.org/genai"
 )
 

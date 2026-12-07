@@ -1,4 +1,4 @@
-module github.com/restrukt-ai/sessiongraphprotocol/examples/sgp-harness-math
+module github.com/yardrail/sessiongraphprotocol/examples/sgp-harness-math
 
 go 1.26.4
 
@@ -6,7 +6,7 @@ require (
 	github.com/cayleygraph/cayley v0.7.7
 	github.com/hidal-go/hidalgo v0.0.0-20190814174001-42e03f3b5eaa
 	github.com/restrukt-ai/openagentcontainers v0.0.0-00010101000000-000000000000
-	github.com/restrukt-ai/sessiongraphprotocol v0.0.0
+	github.com/yardrail/sessiongraphprotocol v0.0.0
 	golang.org/x/net v0.56.0
 )
 
@@ -34,5 +34,5 @@ require (
 
 replace (
 	github.com/restrukt-ai/openagentcontainers => ../../../openagentcontainers
-	github.com/restrukt-ai/sessiongraphprotocol => ../..
+	github.com/yardrail/sessiongraphprotocol => ../..
 )
