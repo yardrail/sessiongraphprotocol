@@ -111,7 +111,7 @@ func nodeEventCases(ts time.Time) []sgp.Event {
 				}},
 			},
 		},
-		}
+	}
 }
 
 func TestEventRoundTrip(t *testing.T) {
