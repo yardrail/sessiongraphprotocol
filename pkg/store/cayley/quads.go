@@ -16,7 +16,7 @@ const (
 	predSession            = "sgp:session"
 	predTimestamp          = "sgp:timestamp"
 	predMessageJSON        = "sgp:message_json"
-	predStatus  = "sgp:status"
+	predStatus             = "sgp:status"
 	predHead               = "sgp:head"
 	predEndReason          = "sgp:end_reason"
 	predEndNode            = "sgp:end_node"

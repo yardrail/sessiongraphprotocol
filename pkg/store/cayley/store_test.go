@@ -8,8 +8,8 @@ import (
 
 	"github.com/cayleygraph/cayley/graph"
 	_ "github.com/cayleygraph/cayley/graph/memstore"
-	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
 	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
 )
 
 func newTestStore(t *testing.T) *cayleystore.Store {
@@ -178,7 +178,7 @@ func TestWriteMemoryNode(t *testing.T) {
 		ID:        "m1",
 		SessionID: "s1",
 		Timestamp: time.Now().UTC(),
-		Kind: sgp.NodeKindMemory,
+		Kind:      sgp.NodeKindMemory,
 		Edges: []sgp.EdgeRef{
 			{Kind: sgp.EdgeKindParent, NodeID: "n1"},
 			{Kind: sgp.EdgeKindDistilledFrom, NodeID: "n1"},

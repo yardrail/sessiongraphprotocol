@@ -13,13 +13,13 @@ import (
 	"syscall"
 
 	cayleygraph "github.com/cayleygraph/cayley/graph"
-	_ "github.com/cayleygraph/cayley/graph/kv/bolt"
 	cayley_kv "github.com/cayleygraph/cayley/graph/kv"
+	_ "github.com/cayleygraph/cayley/graph/kv/bolt"
 	_ "github.com/cayleygraph/cayley/graph/memstore"
 	hidalgo_flat "github.com/hidal-go/hidalgo/kv/flat"
 	hidalgo_leveldb "github.com/hidal-go/hidalgo/kv/flat/leveldb"
-	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
 	"github.com/yardrail/sessiongraphprotocol/pkg/sgp"
+	cayleystore "github.com/yardrail/sessiongraphprotocol/pkg/store/cayley"
 )
 
 type stringSlice []string
